@@ -7,7 +7,7 @@ $crlf=chr(13).chr(10);
 $o_mode=0;         // Код операции
 
 if (empty($_POST['mode']) || empty($_POST['cap']) || empty($_POST['url']) || empty($_POST['hcap']) || empty($_POST['ncap']) || empty($_POST['idText0']) || empty($_POST['idText1']) || empty($_POST['idText2']) || empty($_POST['idText3']) || empty($_POST['idText4']) || empty($_POST['idText5']) || empty($_POST['idText6']) || empty($_POST['idArea1']) || empty($_POST['mlist'])) { header("HTTP/1.1 204 No Content"); exit; }
-$mode=(int)$_POST['mode']; if ($mode<5 || $mode>6) { header("HTTP/1.1 204 No Content"); exit; }
+$mode=(int)$_POST['mode']; if ($mode!=3 and  $mode!=5 and  $mode!=6) { header("HTTP/1.1 204 No Content"); exit; }
 {*text1_12*}
 
 // проверка капчи
@@ -77,11 +77,15 @@ table .tdleft { width:195px; padding:0 0 0 2px; } table .tdmat { padding:0 0 0 2
 require_once $pb_root.'inc/phpmailer/class.phpmailer.php';
 require_once $pb_root.'inc/phpmailer/class.smtp.php';
 
-if ($mode==5 || $mode==6) {
-    if ($mode==5) { // Новый ЗАКАЗ расчитанных материалов - расчитанное покрытие.
-        $theme='{*text1_7*} КАЛЬКУЛЯТОР заказ МАТЕРИАЛЫ '.$theme.' Заказ ('.$number.')';
-    } else { // Новый ЗАКАЗ выполнения работ «под ключ» - расчитанное покрытие со стоимостью работ.
-        $idText0=''; $theme='{*text1_7*} КАЛЬКУЛЯТОР заказ РАБОТ '.$theme.' Заказ ('.$number.')';
+if ($mode==3 || $mode==5 || $mode==6) {
+    if ($mode==3) {
+       $idText0=''; $theme='{*text1_7*} ЗАКАЗ Материалы '.$theme.' Заказ ('.$number.')';
+    } else {
+      if ($mode==5) { // Новый ЗАКАЗ расчитанных материалов - расчитанное покрытие.
+          $theme='{*text1_7*} КАЛЬКУЛЯТОР заказ МАТЕРИАЛЫ '.$theme.' Заказ ('.$number.')';
+      } else { // Новый ЗАКАЗ выполнения работ «под ключ» - расчитанное покрытие со стоимостью работ.
+          $idText0=''; $theme='{*text1_7*} КАЛЬКУЛЯТОР заказ РАБОТ '.$theme.' Заказ ('.$number.')';
+      }
     }
     $pos1 = strpos($mlist,'</tbody></table><div id="dscr"');
     if($pos1!=false) {
@@ -92,7 +96,7 @@ if ($mode==5 || $mode==6) {
     }
     $out0=$theme.'<br><br>';
     $out.='Заказу присвоен номер: '.$number.'<br><br><pre>';
-    if ($mode==5 && $idText0>'') $out.='Город          : '.$idText1.'<br>';
+    $out.='Город          : '.$idText1.'<br>';
     $out.='Имя            : '.$idText1.'<br>';
     $out.='Телефон        : '.$idText2.'<br>';
     $out.='Почта (e-mail) : '.$idText3.'<br>';
@@ -126,7 +130,7 @@ if ($mode==5 || $mode==6) {
       $cm->CharSet    = 'utf-8';
       $cm->Username   = $postSMTP;
       $cm->Password   = $passSMTP;
-      $cm->setFrom($postSMTP,$postSMTP); // Адрес самой почты и имя отправителя
+      $cm->setFrom($postSMTP,'{*text1_4*}'); // Адрес самой почты и имя отправителя
       $cm->addAddress($postSMTP);
       $cm->addAddress($postMainSMTP);
 //      $cm->addAddress('prog1@bk.ru');

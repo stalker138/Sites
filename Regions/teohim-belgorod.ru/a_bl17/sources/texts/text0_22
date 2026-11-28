@@ -21,7 +21,7 @@ if ($mtr[$n] && in_array($n, $list_mtr, true) && (($is_price==0) || (($is_price!
        $name0 = $name2;
        $name2 = '<span style="font-weight:normal; font-size:11px;"> '.$name2.'</span>';
     }
-    $out='<tr><td class="tml" style="height:21px;"><div style="float:left;padding-right:5px;min-width:30px;font-weight:normal;font-size:12px;">'.$f.'</div>'.$new.' '.($pl[$n]?($pl[$n].$name):$name).($pl[$n]?('</'.'a>'):'').$nm0.$name2.'</td>';
+    $out='<tr><td class="tml" style="height:21px;"><div style="float:left;padding-right:5px;min-width:37px;font-weight:normal;font-size:12px;">'.$f.'</div>'.$new.' '.($pl[$n]?($pl[$n].$name):$name).($pl[$n]?('</'.'a>'):'').$nm0.$name2.'</td>';
 
     if ($is_price!=0) {
     foreach($pl_col as $n_col){

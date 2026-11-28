@@ -1,7 +1,7 @@
   <div class="px10b"></div></section></div>
   <div class="dsfooter"></div>
   <div id="dheader"><header>
-  <l1 id="1" id="teohim" title="промышленные полы ЭЛАКОР"><p>БЕЛГОРОД</p></l1>
+  <l1 id="1" id="teohim" title="промышленные полы ЭЛАКОР"><p>{*text1_14*}</p></l1>
     <div id="dh_menu">
       <l1 id="13"<?php if ($pb_page==1013) print $st_current; ?>>Полимерные полы</l1><l1 id="11"<?php if ($pb_page==1011) print $st_current; ?>>Бетонные полы</l1><l1 id="3"<?php if ($pb_page==1003) print $st_current; ?>>ЦЕНЫ материалов</l1><l1 id="10"<?php if ($pb_page==1010) print $st_current; ?>>КАЛЬКУЛЯТОР покрытий</l1><l0 id="38"<?php if ($pb_page==38) print $st_current; ?> id="abasket">ЗАКАЗ</l0><l1 id="6" id="dh_menu_last"<?php if ($pb_page==1006) print $st_current; ?>>КОНТАКТЫ</l1>
     </div>

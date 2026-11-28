@@ -207,9 +207,9 @@
 *end*34
 
 *number*35
-*options*		0000000000
+*options*		1000000000
 *file*			text0_35
-*name*			empty35
+*name*			Yandex Search
 *end*35
 
 *number*36

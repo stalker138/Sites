@@ -265,7 +265,7 @@ fmtr_descr0($ndx_mtr, ' - полиуретановый грунт без рас�
 </div>
 <div id="mtr_body_4">
 <!--noindex-->
-<?php fmtr_srt($a_srt_pu); ?>
+<?php fmtr_srt($a_srt_pu_2k); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>

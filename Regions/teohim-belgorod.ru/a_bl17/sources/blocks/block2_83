@@ -265,7 +265,7 @@ fmtr_descr0($ndx_mtr, '');
 
 <div id="mtr_body_4">
 <!--noindex-->
-<?php fmtr_srt(array(11,12,14,16,17)); ?>
+<?php fmtr_srt($a_srt_pu); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -274,8 +274,3 @@ fmtr_descr0($ndx_mtr, '');
 
 <div class="px10b"></div>
 <p class="link_source">Разработчик ООО "ТэоХим" - <a href="https://teohim.ru/polymer/mtr/gruntovka-glubokogo-proniknovenija/">teohim.ru</a> грунтовка глубокого проникновения</p>
-<div class="pb_hidden">
- <img src="https://elakors.ru/img/labels/poliuretanovaja-gruntovka_50.jpg" alt=""/>
- <img src="https://elakors.ru/img/pol/pu_gruntovka_b.jpg" alt=""/>
- <img src="https://elakors.ru/img/pol/pu_propitka_b.jpg" alt=""/>
-</div>
