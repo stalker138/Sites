@@ -13,117 +13,140 @@
 {*text0_31*}
 var vrm, pirgr, pirfs, pivfs, nkif, pirnp, pirnk, pivrn, pivrm, ifl, pirfl, pivfl, v_pi, gk, fl2, pirfl2, pirgk, pirnk14, a_mtr=[], v_fIter=0;
          /* [ pi, gr, ml, sh,pirsh, sk,pirsk, fs, fl, np, nk, ne, se, sp, vrm, pirgr, pirfs, pivfs, nkif, pirnp, pirnk, 0, fl2, pirfl2 ] */
-/*1.*/
- a_mtr[2] = a_cvr_main[11];
- a_mtr[10] = a_cvr_main[13];
-a_mtr[18] = a_cvr_main[17];
-a_mtr[24] = a_cvr_main[87];
-a_mtr[29] = a_cvr_main[23];
-a_mtr[31] = a_cvr_main[25];
 
-/*2.*/
- a_mtr[3] = a_cvr_main[31];
-a_mtr[11] = a_cvr_main[33];
-a_mtr[19] = a_cvr_main[35];
-a_mtr[25] = a_cvr_main[85];
-a_mtr[30] = a_cvr_main[89];
-a_mtr[32] = a_cvr_main[83];
-a_mtr[33] = a_cvr_main[81];
+/*1*/
+ a_mtr[3] = [11];
+a_mtr[12] = [13];
+a_mtr[20] = [17];
+a_mtr[26] = [87];
+a_mtr[32] = [23];
+a_mtr[35] = [25];
+
+/*2*/
+ a_mtr[4] = [31];
+a_mtr[13] = [33];
+a_mtr[21] = [35];
+a_mtr[27] = [85];
+a_mtr[33] = [89];
+a_mtr[36] = [83];
+a_mtr[38] = [81];
 
 /*3.1.*/
- a_mtr[1] = a_cvr_main[53];
- a_mtr[9] = a_cvr_main[54];
-a_mtr[17] = a_cvr_main[73];
+ a_mtr[1] = [53];
+a_mtr[10] = [54];
+a_mtr[18] = [73];
+a_mtr[40] = [48];
+a_mtr[41] = [49];
 
 /*3.2.*/
- a_mtr[4] = a_cvr_main[51];
-a_mtr[12] = a_cvr_main[52];
-a_mtr[20] = a_cvr_main[55];
+a_mtr[2] = [51];
+a_mtr[11] = [52];
+a_mtr[19] = [55];
 
 /*4.*/
- a_mtr[5] = a_cvr_main[97];
-a_mtr[13] = a_cvr_main[74];
+a_mtr[5] = [97];
+a_mtr[14] = [96];
+a_mtr[22] = [98];
+a_mtr[28] = [99];
+a_mtr[34] = [74];
+a_mtr[37] = [75];
+a_mtr[39] = [92];
 
 /*5.*/
- a_mtr[6] = a_cvr_main[39];
-a_mtr[14] = a_cvr_main[37];
-a_mtr[21] = a_cvr_main[43];
-a_mtr[26] = a_cvr_main[93];
+ a_mtr[6] = [39];
+a_mtr[15] = [37];
+a_mtr[23] = [43];
+a_mtr[29] = [93];
+
+ a_mtr[7] = [18];
 
 /*6.1.*/
- a_mtr[7] = a_cvr_main[63];
-a_mtr[15] = a_cvr_main[64];
-a_mtr[22] = a_cvr_main[65];
-a_mtr[27] = a_cvr_main[66];
+ a_mtr[8] = [63];
+a_mtr[16] = [64];
+a_mtr[24] = [65];
+a_mtr[30] = [66];
 
 /*6.2.*/
- a_mtr[8] = a_cvr_main[67];
-a_mtr[16] = a_cvr_main[68];
-a_mtr[23] = a_cvr_main[69];
-a_mtr[28] = a_cvr_main[70];
-
+ a_mtr[9] = [67];
+a_mtr[17] = [68];
+a_mtr[25] = [69];
+a_mtr[31] = [70];
 
 function f_refresh() {
   var i, cpkr=pkr.length, p=fpb_ById('i_so'); if (p) fpb_setLS('i_so',p.value); p=fpb_ById('i_mb'); if (p) fpb_setLS('i_mb',p.value);
   if (v_tmp_interval) { clearInterval(v_tmp_interval); v_tmp_interval=null; }
   for (i=11; i<cpkr; i+=1) {
     if (pkr[i]) {
+      console.log(i);
       fpb_ById('m' + i).innerHTML = fpb_ById('m_m' + i).innerHTML = '';
-      fpb_ById('r' + i).innerHTML = fpb_ById('m_r' + i).innerHTML = '';
-      fpb_ById('mr' + i).innerHTML = fpb_ById('m_mr' + i).innerHTML = '';
       fpb_ById('mi' + i).innerHTML = fpb_ById('m_mi' + i).innerHTML = '';
-      fpb_ById('ri' + i).innerHTML = fpb_ById('m_ri' + i).innerHTML = '';
-      fpb_ById('mri' + i).innerHTML = fpb_ById('m_mri' + i).innerHTML = '';
+      if (no_work == 0) {
+        fpb_ById('r' + i).innerHTML = fpb_ById('m_r' + i).innerHTML = '';
+        fpb_ById('mr' + i).innerHTML = fpb_ById('m_mr' + i).innerHTML = '';
+        fpb_ById('ri' + i).innerHTML = fpb_ById('m_ri' + i).innerHTML = '';
+        fpb_ById('mri' + i).innerHTML = fpb_ById('m_mri' + i).innerHTML = '';
+      }
     }
   }
   v_pi=1; v_tmp_interval=setInterval(f_iteration,40);
 } function f_iteration() {
   if (v_pi>20 && v_fIter==0) { v_fIter=1; return; } if(v_fIter==1 && v_pi==21) { v_fIter=2; return; } v_fIter=0;
+
   pi = a_mtr[v_pi][0]; /* Покрытие */
-  gr = a_mtr[v_pi][1]; /* Грунтовка */
-  ml = a_mtr[v_pi][2]; /* Медная лента */
-  sh = a_mtr[v_pi][3]; /* Шпатлёвка */ sh=0;
-  pirsh = a_mtr[v_pi][4]; /* Шпатлёвка Расход */ pirsh=0;
-  sk = a_mtr[v_pi][5]; /* Кварц */
-  pirsk = a_mtr[v_pi][6]; /* Кварц Расход */
-  fs = a_mtr[v_pi][7]; /* Финишный слой */
-  fl = a_mtr[v_pi][8]; /* Финишный лак */
-  np = a_mtr[v_pi][9]; /* Наполнитель */
-  nk = a_mtr[v_pi][10]; /* Индекс кварца наполнителя */
-  ne = a_mtr[v_pi][11]; /* Толщина наполнителя */
-  se = a_mtr[v_pi][12]; /* Кол-во слоев финишного слоя */
-  sp = a_mtr[v_pi][13]; /* Тип поверхности (фактурная/шероховатая) */
-  vrm = a_mtr[v_pi][14]; /* Влияние выбранной марки бетона (pi_mb) на стоимость доп.работ */
-  pirgr = a_mtr[v_pi][15]; /* Коэфф-ты расхода грунтовки по маркам бетона */
-  pirfs = a_mtr[v_pi][16]; /* Расход финишного покрытия */
-  nkif = a_mtr[v_pi][18]; /* Индекс кварца */
-  pirnp = a_mtr[v_pi][19]; /* Расход подстилки от толщины */
-  pirnk = a_mtr[v_pi][20]; /* Расход кварца от толщины */
-  fl2 = a_mtr[v_pi][22];
-  pirfl2 =  a_mtr[v_pi][23];
-  ifl = a_mtr[v_pi][24] || [0, 0, 0, 0];
-  pirfl = a_mtr[v_pi][25] || 0;
-  pivfl = a_cvr_w[pi][4] || 0;
-  pivrn = a_cvr_w[pi][0];
-  pivrm = a_cvr_w[pi][1];
-  pivfs = a_cvr_w[pi][2];
-  gk = (pi==71) ? 329 : 0;  /* Разбавитель К */
+  console.log(pi);
+  vrm = a_cvr_main[pi][1];     /* Влияние выбранной марки бетона (pi_mb) на стоимость доп.работ */
 
-  //if (pi==63) { alert(fl2 ); }
+/* *****Группа для грунтования***** */
+  gr = a_cvr_main[pi][2][0]; /* Индекс грунта */
+  pirgr = a_cvr_main[pi][2][1]; /* Расход грунтовки по маркам бетона */
+  pirgrnp = a_cvr_main[pi][2][2]; /* Увеличение Расхода Грунтовки от толщины пола */
 
-  if (pi==71 || pi==73) { pivrn = [0, 0, 1.2, 2.4, 243.6, 244.8]; pivrm = [0, 1.2, 2.4, 3.6, 9.6, 9.6]; }
-  if (pi==83) { /* pirfl = 0.25; pivfl = 0; */ v_pageCalc=1; } else v_pageCalc=0;
-  if (pi==93) { 
-      pirnp = [0.35, 1.0, 1.5, 1.9]; /* Расход подстилки от толщины */
-      pirnk = [1.5, 3, 4.5, 6]; /* Расход кварца от толщины */
-      pivrn = [0, 0, 2.59, 4.32]; pivrm = [0, 0, 0.04, 0.09]; 
-  }
-  if (pi===39 || pi===37) {
-    pirnk14 = a_mtr[v_pi][33]; /* Расход кварца 0.1-0.4 от толщины */
-  }
-  if (pi===71) {
-    pirgk = [0.04, 0.04, 0.04];     /* Расход Разбавитель К от толщины */
-  }
+/* *****Группа для наполнителя/подстилающего слоя***** */
+  np = a_cvr_main[pi][3][0];   /* Индекс наполнителя */
+  pirnp = a_cvr_main[pi][3][1];    /* Расход подстилки от толщины */
+  gp = a_cvr_main[pi][3][2];  /* Индекс грунта подстилающего слоя */
+  pirgp = a_cvr_main[pi][3][3];  /* Расход грунта подстилающего слоя */
+  gk = a_cvr_main[pi][3][4];  /* Разбавитель К */
+  pirgk = a_cvr_main[pi][3][5];  /* Расход Разбавитель К */
+
+/* *****Группа для кварца***** */
+  nkif = a_cvr_main[pi][4][0];    /* Индекс кварца */
+  pirnk = a_cvr_main[pi][4][1];    /* Расход кварца 0.1-0.4 от толщины */
+  nk2 = a_cvr_main[pi][4][2];  /* Индекс кварца 2 */
+  pirnk2 = a_cvr_main[pi][4][3];  /* Расход кварца 2 */
+  pirsk = a_cvr_main[pi][4][4];  /* Расход кварца финишного слоя */
+  pirnk14 = a_cvr_main[pi][4][5]; /* Расход кварца 0.1-0.4 от толщины */
+
+/* *****Группа для финишного слоя***** */
+  fs = a_cvr_main[pi][5][0];   /* Индекс финишного слоя */
+  pirfs = a_cvr_main[pi][5][1];   /* Расход финишного покрытия */
+  pipfs = a_cvr_main[pi][5][2];   /* Индекс финишного покрытия (массив) */
+
+/* *****Группа для финишного лака***** */
+  fl = a_cvr_main[pi][6][0];  /* Индекс финишного лака */
+  pirfl = a_cvr_main[pi][6][1]; /* Расход финишного лака */
+  nfl = a_cvr_main[pi][6][2];  /* Наименование финишного лака */
+  ifl = a_cvr_main[pi][6][3];  /* Индекс финишного лака(массив) */
+  fl6 = a_cvr_main[pi][6][4];  /*  Индекс финишного лака 2 */
+  nfl6 = a_cvr_main[pi][6][5];  /* Расход финишного лака 2 */
+  fl2 = a_cvr_main[pi][6][6];  /* Индекс кварца к финишному лаку */
+  pirfl2 = a_cvr_main[pi][6][7];  /* расход добавки к финишному лаку */
+  nfl2 = a_cvr_main[pi][6][8];  /* добавка к финишному лаку */
+
+/* *****Группа для запаковки***** */
+  nz = a_cvr_main[pi][7][0];  /* Индекс запаковки */
+  pizp = a_cvr_main[pi][7][1];  /* Расход запаковки */
+
+/* *****8 Группа для медной ленты***** */
+  ml = a_cvr_main[pi][8][0];  /* Индекс медной ленты */
+  pirml = a_cvr_main[pi][8][1];  /* Расход  медной ленты */
+
+
+  pivfl = a_cvr_w[pi][4];      /* Работы финишного лака (+) */
+  pimfl = a_cvr_w[pi][5];   /* Доп. материалы финишного лака (+) */
+  pivrn = a_cvr_w[pi][0];     /* Работы от толщины (+) */
+  pivrm = a_cvr_w[pi][1];    /* Доп. материалы от толщины (+) */
+  pivfs = a_cvr_w[pi][2];    /* Доп. материалы от толщины (+) */
   f_i_t(); v_pi+=1; if (v_pi>=a_mtr.length) { clearInterval(v_tmp_interval); v_tmp_interval=null; }
 }
 
