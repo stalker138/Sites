@@ -15,6 +15,8 @@ function chk_remote_user() {
   if (isset($no_metrix) && ($no_metrix==1)) $ret=0;
   if (!$p || $p<1) {
      $uri = $_SERVER['REQUEST_URI'];
+     $cleanUri = explode('?', $uri);
+     $uri = $cleanUri[0];
      if (!$r && ($uri == "/")) { $ret=0; }
   }
   return $ret;

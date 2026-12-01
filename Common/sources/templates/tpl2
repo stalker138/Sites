@@ -7,6 +7,7 @@ if ($pb_page<3000 || $pb_page>3300) print '<meta name="viewport" content="width=
 
 <?php // tpl2 - Для раздела HEAD внешние css и js-файлы, стили и скрипты.
 if ($pb_page>2000 && $pb_page<2004) print '<meta name="robots" content="noindex, nofollow, noarchive"/>';
+else if ($pb_page==3001) print '<meta name="robots" content="noindex, nofollow, noarchive"/>';
 else print '<meta name="robots" content="noarchive"/>';
 ?>
 
