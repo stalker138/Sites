@@ -103,7 +103,7 @@ function get_kat(pi_so) {
 function get_kvrc(pi_so) {
     /* Гибкий коэффициент от площади работ */
     var y = Math.pow(pi_so, -0.209)*4.2386; /* y = Math.pow(pi_so, -0.357)*11.77606; } */
-    /* if (v_page!=2238) return 1; */
+    /* if (pg_pi!=95) return 1; */
     if (pi_so>=1000) y = 1;
     if (pi_so>=2000) y = 0.95;
     if (pi_so>=5000) y = 0.9;
@@ -139,7 +139,7 @@ function fill_results(rid, vals, pi_so) {
      *  rid  - строковый параметр id ячеек строки таблицы (sh, gr, ...)
      *  vals - массив значений ячеек */
     if ($.id('o_r'+rid)) {
-      $.id('o_r'+rid).innerHTML=f_r(pi_so<=0?0:vals[0], pi_so<=0?0:((v_page==2238 && rid=='nk')||((pg_pi==39||pg_pi==51||pg_pi==52||v_page==5005)&&rid=='gk')?3:0));      /* Расход кг/м2 */
+      $.id('o_r'+rid).innerHTML=f_r(pi_so<=0?0:vals[0], pi_so<=0?0:((pg_pi==95 && rid=='nk')||((pg_pi==39||pg_pi==51||pg_pi==52)&&rid=='gk')?3:0));      /* Расход кг/м2 */
       $.id('o_c'+rid).innerHTML=f_r(pi_so<=0?0:vals[1]);                 /* Цена руб/кг */
       $.id('o_k'+rid).innerHTML=f_r2(pi_so<=0?0:vals[2]);                 /* Кол-во кг (тарированное) */
       $.id('o_s'+rid).innerHTML=f_r2(pi_so<=0?0:(vals[1]*vals[2]));        /* Стоимость руб */
@@ -193,9 +193,6 @@ function f_i_t() {
     /* ir = get_kat(pi_so); */       /* категория работ */
     pi_kvrc = get_kvrc(pi_so);  /* категория работ */
 
-    if (v_page==2214 && pi_sh) { pi_vrc=548.4; pi_vmc=114; }
-    if (v_page==2235 && pi_sh) { pi_vrc=666; pi_vmc=108; }
-    if (v_page==2236 && pi_sh) { pi_vrc=692.4; pi_vmc=109.2; }
 <?php if($show) { ?>
     if (fl==-1 && pg_pi !=83) {
        if (v_tmp_interval) { v_tmp_interval=null; clearInterval(v_tmp_interval); }
@@ -235,7 +232,7 @@ function f_i_t() {
             if (pi_np>1) { $.id('instr97_1').style.display='none'; $.id('instr97_2').style.display='block'; }
         }
         if (bi) {
-          if (v_page==2240||v_page==5027) {
+          if (pg_pi==74) {
               sfs = ['Основной слой', 'Элакор-ПЦ Т1 АСТ-7', 'Элакор-ПЦ Т1/Б АСТ-7'];  /* Индексы материалов ПЦ-покрытий */
               pipfs = [123,132];
               fs = pipfs[pi_bi];
@@ -288,7 +285,7 @@ function f_i_t() {
             }
            }
           }
-          if ((pi==51 || pi==52 || pi==53 || pi==54) && (pi==pg_pi||v_page==5004 || v_page==5005)) { /* Для покрытия 51 */
+          if ((pi==51 || pi==52 || pi==53 || pi==54) && (pi==pg_pi)) { /* Для покрытия 51 */
             f_pokr51();
             if (pi_np==0) { pi_rnk2=pi_knk2=pi_rnpz=pi_knpz=0; }
             if (pi_np>0 && show) {
@@ -338,30 +335,19 @@ function f_i_t() {
         }
 
         pi_vrc += pivfl;
-        if (pg_pi==51 || pg_pi==52 || pg_pi==53 || pg_pi==54 || pg_pi==55 || v_page==2225 || v_page==5004 || v_page==5005) pi_vmc += pimfl;
+        if (pg_pi==51 || pg_pi==52 || pg_pi==53 || pg_pi==54 || pg_pi==55) pi_vmc += pimfl;
     }
 
     if (vrm) pi_vrc += parseInt(pkr[pi][pi_mb+6],10);
     if (ne) {
-        if (v_page==5027) {
-            pi_vrc = pivrn[pi_np];
-            pi_vmc = pivrm[pi_np];
-        } else {
-            pi_vrc += pivrn[pi_np];
-            pi_vmc += pivrm[pi_np];
-        }
+         pi_vrc += pivrn[pi_np];
+         pi_vmc += pivrm[pi_np];
     }
-    /* if (v_page!=2238) pi_vrc *= pivrc[ir]; */
+    /* if (pg_pi!=95) pi_vrc *= pivrc[ir]; */
 
     if (pi_sh) {
         pi_rsh = pirsh;                      /* Расход шпатлевки */
         pi_rsk = pirsk;                      /* Расход кварца */
-        if (v_page!=2214 && v_page!=2235 && v_page!=2236) {
-            pi_vrsh = parseFloat(pkr[10][3],10);   /* Работы шпатлевки */
-            pi_vmc += parseFloat(pkr[10][4],10);   /* Доп. материалы */
-            pi_vrc += pi_vrsh;                     /* Доп. работы */
-            /* if (v_page!=2238) pi_vrc *= pivrs[ir]; */
-        }
         pi_ksh = get_kol(sh, pi_rsh*pi_so);
         pi_ksk = get_kol(sk, pi_rsk*pi_so);
     }
@@ -397,7 +383,7 @@ function f_i_t() {
         pi_ksk = get_kol(339, pi_rsk*pi_so);
         fill_results('sk', [pi_rsk, pi_csk, pi_ksk], pi_so);
     }
-    if (pg_pi==37||pg_pi==39||pg_pi==43||v_page==2232) {
+    if (pg_pi==37||pg_pi==39||pg_pi==43) {
         pi_rsk = pirnk14[pi_np];            /* Расход кварца */
         pi_csk = parseInt(mtr[339][ip],10); /* Цена кварца */
         pi_ksk = get_kol(339, pi_rsk*pi_so);
@@ -425,7 +411,7 @@ function f_i_t() {
         pi_cnp = parseInt(mtr[np][ip],10);
         <?php if($show) { ?>
           fill_results('np', [pi_rnp, pi_cnp, pi_knp], pi_so);
-          if (pg_pi==51 || pg_pi==52 || pg_pi==53 || pg_pi==54 || v_page==5005 || ((pi==51 || pi==52) && (v_page==5004))) { /* Для покрытия 51 */
+          if (pg_pi==51 || pg_pi==52 || pg_pi==53 || pg_pi==54) { /* Для покрытия 51 */
             if (pi_np>0 && show) {
               pi_cnk2 = parseInt(mtr[nk2][ip],10);
               pi_cnpz = parseInt(mtr[nz][ip],10);

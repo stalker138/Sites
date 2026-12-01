@@ -23,7 +23,7 @@ if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004
   <nav><div id="dnav"><?php include_once $pb_root."inc/dnavigator.php"; ?></div></nav>
   <div id="dl_menu"><aside>
     <div class="px5"></div>
-    <?php if($pb_page<231 || $pb_page>249) { ?><l0 id="85" id="aobjlist" <?php print 'onclick="this.innerHTML='."'<span style=\'font-size:14px;line-height:35px\'>Карта открывается...</span>'".'"'; ?> title="Объекты на карте с возможностью выбора региона, типа объекта и типа покрытия">Выполненные объекты<br>на карте</l0><?php } ?>
+    <?php if($pb_page<231 || $pb_page>249) { ?><l0 id="85" id="aobjlist" <?php print 'onclick="this.innerHTML='."'<span style=\'font-size:14px;line-height:35px\'>Карта открывается...</span>'".'"'; ?> title="Объекты на карте с возможностью выбора региона, типа объекта и типа покрытия">Выполненные объекты<br>на карте <span>Смотрите ></span></l0><?php } ?>
     <div class="px5"></div>
     <?php include_once $pb_root.'inc/dlmenu'.(($pb_page>230 && $pb_page<250) ? '_p' : '').'.php'; ?>
     <?php if ($pb_page!=250) { ?>

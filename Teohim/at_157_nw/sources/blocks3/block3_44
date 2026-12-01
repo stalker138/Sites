@@ -7,7 +7,7 @@
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Шаталов Андрей Александрович </td></tr>
 <tr><td><span>Адрес:</span></td><td>г. Иваново, Фабричный проезд, д.6</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79303303640">+7 930 330-36-40</a></div><div><a href="tel:+79203443491">+7 920 344-34-91</a><?php f_print_wa('79203443491', 1, 1) ?></div></td></tr>
+<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79022419352">+7 902 241-93-52</a></div><div><a href="tel:+79203443491">+7 920 344-34-91</a><?php f_print_wa('79203443491', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td colspan="3"><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-ivn.ru/" target="_blank">Наливные полимерные полы Иваново</a></td></tr>
 </tbody>

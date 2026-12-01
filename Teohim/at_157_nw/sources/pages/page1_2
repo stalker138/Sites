@@ -60,6 +60,7 @@
 {*tpl10*}</head><body>
 {*text0_1*}
 {*tpl16*}
+<?php $arr_mtr_micro=array();?>
 {*block1_2*}
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}

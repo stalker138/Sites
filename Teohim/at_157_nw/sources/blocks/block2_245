@@ -27,7 +27,7 @@
 
 <p>Описание применяемых материалов.</p>
 <ul>
-<li class="mt5">Элакор-ЭД Эмаль АСТ-7 - <?php print '<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" target="_blank">';?>Антистатическая Эмаль</a>, двухкомпонентная, электропроводящая.</li>
+<li class="mt5">Элакор-ЭД Эмаль АСТ-7 - <?php print $pl[51].'Антистатическая Эмаль<'.'/a>'; ?>, двухкомпонентная, электропроводящая.</li>
 </ul>
 <div class="px10b"></div>
 <p><l1 id="102" class="fwb">Эпоксидные полы Элакор</l1> – полный перечень</p>

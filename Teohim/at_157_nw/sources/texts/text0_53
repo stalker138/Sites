@@ -4,6 +4,7 @@ var a_imtr=[0,0,0,0,0,0,0,0,0,0,0,1,0,7,0,0,0,13,0,0,0,0,0,20,0,23,0,0,0,0,0,2,0
 var pi, gr, ml, sh,pirsh, sk,pirsk, fs, fl, np, nk, ne, se, sp, vrm, pirgr, pirfs, pivfs, nkif, pirnp, pirnk, pirnk2, pizp;
 var vrm, pirgr, pirfs, pivfs, nkif, pirnp, pirnk, pivrn, pivrm, ifl, pirfl, fl2, pirfl2, pivfl, nfl, nfl2, v_pi, gk=0, pirgk, pirnk14, a_mtr=[], pimfl;
          /* [ pi, gr, ml, sh,pirsh, sk,pirsk, fs, fl, np, nk, ne, se, sp, vrm, pirgr, pirfs, pivfs, nkif, pirnp, pirnk, 0, fl2, pirfl2] */
+/*1*/
  a_mtr[3] = [11];
 a_mtr[12] = [13];
 a_mtr[20] = [17];
@@ -11,6 +12,7 @@ a_mtr[26] = [87];
 a_mtr[32] = [23];
 a_mtr[35] = [25];
 
+/*2*/
  a_mtr[4] = [31];
 a_mtr[13] = [33];
 a_mtr[21] = [35];
@@ -19,16 +21,19 @@ a_mtr[33] = [89];
 a_mtr[36] = [83];
 a_mtr[38] = [81];
 
+/*3.1.*/
  a_mtr[1] = [53];
 a_mtr[10] = [54];
 a_mtr[18] = [73];
 a_mtr[40] = [48];
 a_mtr[41] = [49];
 
+/*3.2.*/
 a_mtr[2] = [51];
 a_mtr[11] = [52];
 a_mtr[19] = [55];
 
+/*4.*/
 a_mtr[5] = [97];
 a_mtr[14] = [96];
 a_mtr[22] = [98];
@@ -37,6 +42,7 @@ a_mtr[34] = [74];
 a_mtr[37] = [75];
 a_mtr[39] = [92];
 
+/*5.*/
  a_mtr[6] = [39];
 a_mtr[15] = [37];
 a_mtr[23] = [43];
@@ -44,11 +50,13 @@ a_mtr[29] = [93];
 
  a_mtr[7] = [18];
 
+/*6.1.*/
  a_mtr[8] = [63];
 a_mtr[16] = [64];
 a_mtr[24] = [65];
 a_mtr[30] = [66];
 
+/*6.2.*/
  a_mtr[9] = [67];
 a_mtr[17] = [68];
 a_mtr[25] = [69];

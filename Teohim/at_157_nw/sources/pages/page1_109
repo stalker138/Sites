@@ -11,6 +11,7 @@
 <?php /* Большие экраны (от 1000px) */ ?>
 {*text0_1*}
 {*tpl16*}
+<?php $arr_mtr_micro=array();?>
 {*block1_109*}
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}

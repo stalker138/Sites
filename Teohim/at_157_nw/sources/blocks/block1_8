@@ -10,7 +10,7 @@
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th7.fmtr7(161).fmtr7(164).fmtr7(163).fmtr7(167).fmtr7(168).fmtr7(165).fmtr7(166).fmtr7(169);
+print $th7.fmtr7(161).fmtr7(164).fmtr7(167).fmtr7(163).fmtr7(168).fmtr7(165).fmtr7(166).fmtr7(169);
 ?></tbody></table>
 <div class="px5"></div>
 </div>
@@ -114,3 +114,5 @@ print $tblt2;
 {*text5_4*}
 
 <div id="dateDoc" style="margin-top:7px">10авг24</div><div class="px0"></div>
+<?php fmtr_micro_cat('Материалы для для антикоррозионной защиты Элакор', 'Антикоррозионные покрытия предназначены для защиты следующих поверхностей: сталь углеродистая и низколегированная, сталь оцинкованная. Защитные покрытия для металла отличаются высокой долговечностью', '/img/mtr/p161.png', $arr_mtr_micro);
+?>

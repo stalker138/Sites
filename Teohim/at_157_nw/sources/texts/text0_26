@@ -7,32 +7,109 @@ $smb[2] = array("option"=>"300", "mb"=>"22.5", "sel"=>1);
 $smb[3] = array("option"=>"350", "mb"=>"25");
 }
 
-$arr_fl = array(array("option"=>"НЕТ", "value"=>"0"), array("option"=>"матовый", "value"=>"1"), array("option"=>"полуматовый", "value"=>"2"), array("option"=>"глянцевый", "value"=>"3"));
+$arr_mb = array("id"=>"i_mb");
+
+$arr_se = array(array("value"=>"0",  "option"=>"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1", "sel"=>1),
+                array("value"=>"1",  "option"=>"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2"));
+
+$arr_shp = array("id"=>"i_se", "id_td"=>"i_shp_td", "nm_td"=>"Поверхность покрытия", "onchng"=>"f_i_t('i_se'); $.id('id_sub').focus();", 
+                 "select"=>array(array("value"=>"0",  "option"=>"&nbsp;Шероховатая", "sel"=>1),
+                                 array("value"=>"1",  "option"=>"&nbsp;Фактурная"))
+                );
+$arr_ant = array("id"=>"i_ant", "id_td"=>"i_ant_td", "nm_td"=>"СП 29.13330.2011, пункт", "onchng"=>"f_calc('i_ant');", "center"=>1, 
+                 "select"=>array(array("value"=>"2",  "option"=>"5.12", "sel"=>1),
+                                 array("value"=>"3",  "option"=>"5.13"),
+                                 array("value"=>"4",  "option"=>"5.14"))
+                );
+
+$arr_fl = array(array("value"=>"0", "option"=>"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;НЕТ"), array("value"=>"1", "option"=>"&nbsp;матовый"), array("value"=>"2", "option"=>"&nbsp;полуматовый"), array("value"=>"3", "option"=>"&nbsp;глянцевый"));
+
+$arr_fl_def = array("id"=>"i_fl", "id_td"=>"i_fl_td", "nm_td"=>"Финишный лак", "onchng"=>"f_i_t('i_fl'); $.id('id_sub').focus();", "select"=>$arr_fl);
+
+$arr_fl_dec = $arr_fl_def;
+$arr_fl_dec["select"] = array($arr_fl[1], $arr_fl[2], $arr_fl[3]);
+
+$arr_fl_el = $arr_fl_def;
+$arr_fl_el["select"] = array($arr_fl[0], $arr_fl[1], $arr_fl[3]);
+
+$arr_fl_ed = $arr_fl_def;
+$arr_fl_ed["select"] = array($arr_fl[0], $arr_fl[1], $arr_fl[2]);
+
+$arr_snt = array();
+if (isset($snt)) {
+  for ($t=0; $t<count($snt); $t++) {
+      $arr = array("value"=>$t, "option"=>$snt[$t]);
+      if (!$t) $arr["sel"] = 1;
+      $arr_snt[] = $arr;
+  }
+}
+$arr_sen_def = array("id"=>"i_np", "id_td"=>"i_sen_td", "nm_td"=>"Толщина Наливного пола, мм.", "onchng"=>"f_i_t('i_np'); $.id('id_sub').focus();", "select"=>$arr_snt, "center"=>1);
+$arr_sen_pc = $arr_sen_def;
+$arr_sen_pc["nm_td"] = "Толщина ПЦ пола, мм.";
+
+$arr_sen_pp = $arr_sen_def;
+$arr_sen_pp["nm_td"] = "Толщина покрытия, мм.";
+
 
 $arr_prm_in = array();
 
 for ($i=0; $i<200; $i++) {
    $arr_prm_in[$i]=array(0);
 }
-$arr_prm_in[11] = array(array("id"=>"i_mb"));
-$arr_prm_in[13] = array(array("id"=>"i_mb"));
-$arr_prm_in[17] = array(array("id"=>"i_mb"));
+$arr_prm_in[11] = array($arr_mb);
+$arr_prm_in[13] = array($arr_mb);
+$arr_prm_in[17] = array($arr_mb);
+$arr_prm_in[18] = array($arr_mb);
 
-$arr_prm_in[23] = array(array("id"=>"i_mb"));
-$arr_prm_in[25] = array(array("id"=>"i_mb"));
+$arr_prm_in[23] = array($arr_mb);
+$arr_prm_in[25] = array($arr_mb);
 
-$arr_prm_in[31] = array(array("id"=>"i_mb"));
-$arr_prm_in[33] = array(array("id"=>"i_mb"));
-$arr_prm_in[35] = array(array("id"=>"i_mb"));
-
-$arr_prm_in[83] = array(array("id"=>"i_mb"));
-$arr_prm_in[85] = array(array("id"=>"i_mb"));
-$arr_prm_in[87] = array(array("id"=>"i_mb"));
-$arr_prm_in[89] = array(array("id"=>"i_mb"), 
-                        array("id"=>"i_fl", "id_td"=>"i_fl_td", "nm_td"=>"Финишный лак", "onchng"=>"f_i_t('i_fl'); $.id('id_sub').focus();", 
-                               "select"=>array($arr_fl[1], $arr_fl[2], $arr_fl[3])
-                              )
+$arr_prm_in[31] = array($arr_mb);
+$arr_prm_in[33] = array($arr_mb, 
+                        array("id"=>"i_se", "id_td"=>"i_se_td", "nm_td"=>"Количество слоёв Эмали", "onchng"=>"f_i_t('i_se'); $.id('id_sub').focus();", "select"=>$arr_se)
                         );
+$arr_prm_in[35] = array($arr_mb);
+$arr_prm_in[37] = array($arr_mb, $arr_sen_pp, $arr_shp);
+$arr_prm_in[39] = array($arr_mb, $arr_sen_pp, $arr_shp);
+
+$arr_prm_in[43] = array($arr_mb, $arr_sen_pp, $arr_shp);
+$arr_prm_in[48] = array($arr_mb, $arr_fl_el);
+$arr_prm_in[49] = array($arr_fl_el);
+
+$arr_prm_in[51] = array($arr_mb, $arr_sen_def, $arr_fl_ed);
+$arr_prm_in[52] = array($arr_mb, $arr_sen_def, $arr_fl_ed);
+$arr_prm_in[53] = array($arr_mb, $arr_sen_def, $arr_fl_def);
+$arr_prm_in[54] = array($arr_mb, $arr_sen_def, $arr_fl_def);
+$arr_prm_in[55] = array($arr_mb, $arr_fl_def);
+
+$arr_prm_in[63] = array($arr_mb, $arr_ant);
+$arr_prm_in[64] = array($arr_mb);
+$arr_prm_in[65] = array($arr_mb);
+$arr_prm_in[66] = array($arr_mb);
+$arr_prm_in[67] = array($arr_mb, $arr_ant);
+$arr_prm_in[68] = array($arr_mb, $arr_ant);
+$arr_prm_in[69] = array($arr_mb);
+$arr_prm_in[70] = array($arr_mb);
+
+$arr_prm_in[73] = array($arr_mb, $arr_sen_def);
+$arr_prm_in[74] = array($arr_sen_pc);
+$arr_prm_in[75] = array($arr_sen_pc, $arr_ant);
+
+$arr_prm_in[83] = array($arr_mb, $arr_fl_dec);
+$arr_prm_in[85] = array($arr_mb);
+$arr_prm_in[87] = array($arr_mb);
+$arr_prm_in[89] = array($arr_mb);
+
+$arr_prm_in[92] = array(array("id"=>"i_se", "id_td"=>"i_se_td", "nm_td"=>"Количество слоёв Эмали", "onchng"=>"f_i_t('i_se'); $.id('id_sub').focus();", 
+                          "select"=>array(
+                array("value"=>"0",  "option"=>"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2", "sel"=>1),
+                array("value"=>"1",  "option"=>"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3")))
+                        );
+$arr_prm_in[93] = array($arr_mb, $arr_sen_pp, $arr_shp);
+$arr_prm_in[96] = array($arr_sen_pc);
+$arr_prm_in[97] = array($arr_sen_pc);
+$arr_prm_in[98] = array($arr_sen_pc);
+$arr_prm_in[99] = array($arr_sen_pp, $arr_shp);
 
 ?>
 <?php include $pb_root."inc/cin.php"; // page0_26 - Для РАСЧЁТОВ - общие блоки и переменные (HTML и входные PHP-параметры) ?>

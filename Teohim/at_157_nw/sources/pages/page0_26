@@ -5,8 +5,8 @@ if (isset($pg_pi)) {
 }
 $prm_in = 0;
 if (isset($arr_prm_in)) {
-$arr_prm_in = $arr_prm_in[$pg_pi_set ];
-$prm_in = 0;
+$arr_prm_in = $arr_prm_in[$pg_pi_set];
+if ($arr_prm_in[0] != 0) $prm_in = 1;
 }
 
 function make_tr_mb() {
@@ -40,10 +40,31 @@ function make_tr_mb() {
 </tr>
 
 <?php if ($prm_in) { 
-
+print('<!-- arr_prm -->');
 foreach ($arr_prm_in as $prm_in) {
+  $fc = '';
   $prm = $prm_in["id"];
   if ($prm=="i_mb") make_tr_mb();
+  else {
+     $arr_sel = $prm_in["select"];
+     if ($prm_in["center"]) $fc = ' style="text-align:center;"';
+     $s_out = '<tr>
+        <td class="tdleft">'.$prm_in["nm_td"].'</td>
+        <td id="'.$prm_in["id_td"].'" class="pad0" style="background:#49ff79;">
+          <select id="'.$prm.'" class="i_t" onchange="'.$prm_in["onchng"].'">';
+     foreach ($arr_sel as $row) {
+        if ($row) {
+           $s_out .= '<option'.$fc.' value="'.$row["value"].'"';
+           if ($row["sel"]) $s_out .= ' selected';
+           $s_out .= '>'.$row["option"].'</option>';
+        }
+     }
+     $s_out .= '
+          </select>
+        </td>
+        </tr>';
+     print($s_out);
+  }
 }
 
  } else { ?>

@@ -1,5 +1,5 @@
 <h1>Краска для бетона</h1>
-<div class="px3"></div>
+<div class="px5"></div>
 
 <p><strong>Эмали и Краски для бетона «Элакор»</strong>- современные материалы для устройства долговечных износостойких химически стойких покрытий бетона, бетонных полов</p>
 <p class="fs13" style="margin-top:15px;line-height: 18px;margin-bottom:5px;"><span>ООО «ТэоХим»</span> - производство и поставка эмалей и красок для бетона, выполнение работ. <span style="white-space:nowrap">Опыт {*text5_6*}.</span><br>
@@ -149,3 +149,5 @@ print fmtr8(49).fmtr8(51);
  <img src="/img/lak_dlja_betonnogo_pola.jpg" title="" alt=""/>
  <img src="/img/kraski_dlja_betona.jpg" title="" alt=""/>
 </div>
+<?php fmtr_micro_cat('Эмали и Краски для бетона Элакор', 'Эмали и Краски для бетона «Элакор»- современные материалы для устройства долговечных износостойких химически стойких покрытий бетона, бетонных полов', '/img/kraska_po_betonu.jpg', $arr_mtr_micro);
+?>

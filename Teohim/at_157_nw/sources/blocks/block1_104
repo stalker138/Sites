@@ -206,3 +206,5 @@ print fmtr8(257,'','%Бетоноконтакт%',' ',' ');
  <img src="/img/gruntovka-dlja-betonnogo-pola.jpg" title="" alt=""/>
  <img src="/img/prajmer-dlja-betona.jpg" title="" alt=""/>
 </div>
+<?php fmtr_micro_cat('Грунтовки для бетона Элакор', 'Грунтовки для бетона – составы для грунтования бетонной поверхности при нанесении полимерных покрытий - полиуретановых полов и эпоксидных полов.', '/img/gruntovka-dlja-betona.jpg', $arr_mtr_micro);
+?>

@@ -1,3 +1,5 @@
+<!-- не индексируется -->
+<noindex>
 <div class="pb_hidden">
 <?php // Цены на все материалы из файла /sys/materials_new (в каждом DIVe для материала по 6 SPANов с ценами, Тара)
 for ($i=1; $i<351; $i++) {
@@ -13,4 +15,4 @@ for ($i=1; $i<351; $i++) {
         print '<span id="idTara'.$i.'">'.$tara.'</span></div>';
     }
 } $tht='<tr id="trt0th" class="trt_none"><th class="fwb" style="width:80px;min-width:80px">Фасовка</th><th style="width:112px;min-width:112px">Кол-во, кг</th><th style="width:65px;min-width:65px">Цена за кг</th><th style="width:85px;min-width:85px">Стоимость</th></tr>'.'<tr id="trt1th" class="trt_none" style="height:10px"><td colspan="4"></td></tr>';
-?></div>
+?></div></noindex>

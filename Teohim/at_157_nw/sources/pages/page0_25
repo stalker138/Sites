@@ -14,7 +14,7 @@ $pl[17]='<l2 id="3">';  // </l2> Эмаль-60 - полиуретановая к
 $pl[18]='<l2 id="7">';  // </l2> 1.2.6. Эмаль-2К/100 - фактурная, без растворителей
 $pl[19]='<l2 id="4">';  // </l2> Эмаль-2К - краска для асфальта
 $pl[20]='<l2 id="6">';  // </l2> Эмаль-60 - Полуматовая
-$pl[21]='<a href="https://teohim.ru/downloads/poliuretan-emal-gladkaya.pdf?'.filemtime($pb_root.'downloads/poliuretan-emal-gladkaya.pdf').'" target="_blank">';  // </a> 1.2.7. Эмаль-2К/100 - гладкая, без растворителей
+$pl[21]='<l2 id="128">';  // </l2> 1.2.7. Эмаль-2К/100 - гладкая, без растворителей
 $pl[22]='<l2 id="24">';  // </l2> Эмаль-60 Глянцевая полиуретановая
 $pl[23]='<l2 id="5">';  // </l2> Лак-60 - полиуретановый лак
 $pl[24]='<l2 id="123">';  // </l2> Эмаль-60 СК ПРОФ - полиуретановая краска для бетона
@@ -143,7 +143,7 @@ $pl[147]='<l2 id="43">';  // </l2> Люкс Лак-Р Глубоко Матов�
 $pl[148]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-sk-prof.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-sk-prof.pdf').'" target="_blank">';  // </a> 
 $pl[149]='<l2 id="131">';  // </l2>
 $pl[150]='<l2 id="132">';  // </l2>
-$pl[151]='<l2 id="132">';  // </l2>
+$pl[151]='<l2 id="133">';  // </l2>
 $pl[153]='<l2 id="44">';  // </l2> Люкс Лак-В Матовый , блеск 7-10% (водный)
 // $pl[155]='<l1 id="1" style="color:#f00000">'; // </l1>
 $pl[154]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-v-polumat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-v-polumat.pdf').'" target="_blank">';  // </a> 4.6.3. Люкс Лак-В Полуматовый (водный)
@@ -585,15 +585,12 @@ $pdwnl[43]='<'.'a href="/instructions/svetoskoikoe-kvartz-pokrytie.pdf?'.filemti
 $pdwnl[45]='<'.'a href="/instructions/fakturnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/fakturnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Фактурное покрытие инструкция';
 $pdwnl[48]='<'.'a href="/instructions/elastichnyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/elastichnyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эластичный технология';
 $pdwnl[49]='<'.'a href="/instructions/rezinovyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/rezinovyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Резиновый технология';
-
-//$pdwnl[51]='<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик технология';
-$pdwnl[51]=array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик толщина 2мм технология', '<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-3mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик толщина 3мм технология', '<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-4mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик толщина 4мм технология');
-//$pdwnl[52]='<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный технология';
-$pdwnl[52]=array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный толщина 2мм технология', '<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-3mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный толщина 3мм технология', '<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-4mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный толщина 4мм технология');
-$pdwnl[53]=array('<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый толщина 2мм технология', '<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-3mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый толщина 3мм технология', '<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-4mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый толщина 4мм технология');
-$pdwnl[54]=array('<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый толщина 2мм технология', '<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-3mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый толщина 3мм технология', '<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-4mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый толщина 4мм технология');
+$pdwnl[51]=array(array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик толщина 2мм технология', '2мм', 'instr53_2'), array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-3mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик толщина 3мм технология', '3мм', 'instr53_3'), array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-4mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик толщина 4мм технология', '4мм', 'instr53_4'));
+$pdwnl[52]=array(array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный толщина 2мм технология', '2мм', 'instr53_2'), array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-3mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный толщина 3мм технология', '3мм', 'instr53_3'), array('<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-4mm-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный толщина 4мм технология','4мм', 'instr53_4'));
+$pdwnl[53]=array(array('<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый толщина 2мм технология', '2мм', 'instr53_2'), array('<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-3mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый толщина 3мм технология', '3мм', 'instr53_3'), array('<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-4mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый толщина 4мм технология', '4мм', 'instr53_4'));
+$pdwnl[54]=array(array('<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый толщина 2мм технология', '2мм', 'instr53_2'), array('<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-3mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-3mm-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый толщина 3мм технология', '3мм', 'instr53_3'), array('<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-4mm-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-4mm-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый толщина 4мм технология', '4мм', 'instr53_4'));
 $pdwnl[55]='<'.'a href="/instructions/beloe-pokrytie.pdf?'.filemtime($pb_root.'instructions/beloe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Белое наливное покрытие ТЕХНОЛОГИЯ';
-$pdwnl[63]=array('<'.'a href="/instructions/antistat-tp-ed-pol.pdf?'.filemtime($pb_root.'instructions/antistat-tp-ed-pol.pdf').'" class="tpdf" target="_blank" title="Антистатический наливной пол Эпоксидный АСТ7 ТЕХНОЛОГИЯ', '<'.'a href="/instructions/antistat-tp-ed-pol_ast6.pdf?'.filemtime($pb_root.'instructions/antistat-tp-ed-pol_ast6.pdf').'" class="tpdf" target="_blank" title="Антистатический наливной пол Эпоксидный АСТ6 ТЕХНОЛОГИЯ');
+$pdwnl[63]=array(array('<'.'a href="/instructions/antistat-tp-ed-pol.pdf?'.filemtime($pb_root.'instructions/antistat-tp-ed-pol.pdf').'" class="tpdf" target="_blank" title="Антистатический наливной пол Эпоксидный АСТ7 ТЕХНОЛОГИЯ', 'АСТ7', 'instr63_1'), array('<'.'a href="/instructions/antistat-tp-ed-pol_ast6.pdf?'.filemtime($pb_root.'instructions/antistat-tp-ed-pol_ast6.pdf').'" class="tpdf" target="_blank" title="Антистатический наливной пол Эпоксидный АСТ6 ТЕХНОЛОГИЯ', 'АСТ6', 'instr63_2'));
 $pdwnl[64]='<'.'a href="/instructions/antistat-tp-pu-pol.pdf?'.filemtime($pb_root.'instructions/antistat-tp-pu-pol.pdf').'" class="tpdf" target="_blank" title="Антистатический наливной пол Полиуретановый ТЕХНОЛОГИЯ';
 $pdwnl[65]='<'.'a href="/instructions/antistat-er-ed-pol.pdf?'.filemtime($pb_root.'instructions/antistat-er-ed-pol.pdf').'" class="tpdf" target="_blank" title="Электрорассеивающий наливной пол Эпоксидный ТЕХНОЛОГИЯ';
 $pdwnl[66]='<'.'a href="/instructions/antistat-er-pu-pol.pdf?'.filemtime($pb_root.'instructions/antistat-er-pu-pol.pdf').'" class="tpdf" target="_blank" title="Электрорассеивающий наливной пол Полиуретановый ТЕХНОЛОГИЯ';
@@ -604,7 +601,7 @@ $pdwnl[70]='<'.'a href="/instructions/antistat-er-pu-pokr.pdf?'.filemtime($pb_ro
 $pdwnl[71]='<'.'a href="/instructions/promyshlennyj-nalivnoj-pol-jepoksidnyj.pdf?'.filemtime($pb_root.'instructions/promyshlennyj-nalivnoj-pol-jepoksidnyj.pdf').'" class="tpdf" target="_blank" title="Промышленный наливной пол Эпоксидный ТЕХНОЛОГИЯ';
 $pdwnl[73]='<'.'a href="/instructions/promyshlennyj-nalivnoj-pol-poliuretanovyj.pdf?'.filemtime($pb_root.'instructions/promyshlennyj-nalivnoj-pol-poliuretanovyj.pdf').'" class="tpdf" target="_blank" title="Наполненный наливной пол Полиуретановый ТЕХНОЛОГИЯ';
 $pdwnl[74]='<'.'a href="/instructions/pz-pt1-ast-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-pt1-ast-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антистатическое Полиуретан цементное покрытие наливное Элакор-ПЦ Т1 - ТЕХНОЛОГИЯ';
-$pdwnl[75]=array('<'.'a href="/instructions/pz-ast7-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-ast7-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антистатический Проводящий полиуретан-цементный пол АСТ-7 - ТЕХНОЛОГИЯ', '<'.'a href="/instructions/pz-ast6-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-ast6-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антистатический Проводящий полиуретан-цементный пол АСТ-6 - ТЕХНОЛОГИЯ');
+$pdwnl[75]=array(array('<'.'a href="/instructions/pz-ast7-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-ast7-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антистатический Проводящий полиуретан-цементный пол АСТ-7 - ТЕХНОЛОГИЯ', 'АСТ7', 'instr75_1'), array('<'.'a href="/instructions/pz-ast6-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-ast6-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антистатический Проводящий полиуретан-цементный пол АСТ-6 - ТЕХНОЛОГИЯ', 'АСТ6', 'instr75_2'));
 
 
 $pdwnl[76]='<'.'a href="/instructions/antistat-pu-r-metal.pdf?'.filemtime($pb_root.'instructions/antistat-pu-r-metal.pdf').'" class="tpdf" target="_blank" title="Антистатическое Окрасочное покрытие по рифленому металлу ТЕХНОЛОГИЯ';
@@ -623,7 +620,7 @@ $pdwnl[92]='<'.'a href="/instructions/pz-pokrytie.pdf?'.filemtime($pb_root.'inst
 $pdwnl[94]='<'.'a href="/instructions/poliuretan-cement-knp-skprof.pdf?'.filemtime($pb_root.'instructions/poliuretan-cement-knp-skprof.pdf').'" class="tpdf" target="_blank" title="Полиуретан-цементное покрытие с кварцем Т4 СК ПРОФ ТЕХНОЛОГИЯ';
 
 $pdwnl[96]='<'.'a href="/instructions/pz-pt3-nalivnoj-sostav.pdf?'.filemtime($pb_root.'instructions/pz-pt3-nalivnoj-sostav.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементный наливной состав Элакор-ПЦ Т3 - ТЕХНОЛОГИЯ';
-$pdwnl[97]=array('<'.'a href="/instructions/pz-pt1-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-pt1-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементное покрытие наливное Элакор-ПЦ Т1 - ТЕХНОЛОГИЯ', '<'.'a href="/instructions/pz-pt2-nalivnoj-pol.pdf?'.filemtime($pb_root.'instructions/pz-pt2-nalivnoj-pol.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементное покрытие наливное Элакор-ПЦ Т2 - ТЕХНОЛОГИЯ');
+$pdwnl[97]=array(array('<'.'a href="/instructions/pz-pt1-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-pt1-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементное покрытие наливное Элакор-ПЦ Т1 - ТЕХНОЛОГИЯ', 'Т1', 'instr97_1'), array('<'.'a href="/instructions/pz-pt2-nalivnoj-pol.pdf?'.filemtime($pb_root.'instructions/pz-pt2-nalivnoj-pol.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементное покрытие наливное Элакор-ПЦ Т2 - ТЕХНОЛОГИЯ', 'Т2', 'instr97_2'));
 
 $pdwnl[98]='<'.'a href="/instructions/poliuretan-cement-beziskr.pdf?'.filemtime($pb_root.'instructions/poliuretan-cement-beziskr.pdf').'" class="tpdf" target="_blank" title="Безыскровый полиуретан-цементный пол ТЕХНОЛОГИЯ';
 
@@ -674,8 +671,10 @@ $th='<tr><th class="thml" style="padding-left:7px;width:370px"><div style="float
 $th5='<tr><th class="thml" style="padding-left:7px;width:365px"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала</th><th>до 59кг</th><th>60-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 $thp='<tr><th>до 59кг</th><th>60-199кг</th><th style="white-space:nowrap">200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:30px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 //$dthm='<tr><th class="thml fs11" style="width:360px">Описание материала</th><th>до 59кг</th><th>60-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:40px">&nbsp;</th></tr>';
-$th7='<tr><th class="thml" style="padding-left:7px;min-width:430px;"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала</th><th style="width:15px"></th><th>до 59кг</th><th>60-199кг</th><th>200-499</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
+$th7='<tr><th class="thml" style="padding-left:7px;min-width:430px;"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала<div class="fs10" style="float:right;text-align:right"> знак <span class="fwb cf00 fs11">?</span> - краткое описание &nbsp;</div></th><th style="width:15px"></th><th>до 59кг</th><th>60-199кг</th><th>200-499</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 $thp8='<tr><th>до 59кг</th><th>60-199кг</th><th style="white-space:nowrap">200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:30px;"></th><th style="width:30px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
+$th71='<tr><th class="thml" style="padding-left:7px;min-width:430px;"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала</th><th>до 59кг</th><th>60-199кг</th><th>200-499</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
+$thp81='<tr><th>до 59кг</th><th>60-199кг</th><th style="white-space:nowrap">200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:30px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 
 // Для покрытий fcvr3()
 $tbl1='<div><table class="tmtr" style="box-shadow:none;background:#eeeeee;"><tbody><tr><th rowspan="2" style="width:340px">Перейти в подробный расчет:</th><th colspan="3"><span class="fs12" style="font-weight:bold">Цена за 1 м2, руб.</span></th><th colspan="3"><span class="fs12" style="font-weight:bold">Стоимость за всю площадь, руб.</span></th></tr><tr><th style="width:40px;">Мат-лы</th><th style="width:40px;">Работы</th><th class="fwb" style="width:45px;">Мат+Раб</th><th style="width:70px;">Материалы</th><th style="width:65px;">Работы</th><th class="fwb" style="width:70px;">Мат + Раб</th></tr>';
@@ -886,9 +885,10 @@ return $out;
 }
 
 // МАТЕРИАЛЫ. Вариант 7. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722 &#128465
-function fmtr7($n=0, $f='',$nm='',$nm2='',$nm1='') {
-global $mtrt, $pl, $pb_page;
+function fmtr7($n=0, $f='',$nm='',$nm2='',$nm1='', $dop_descr=0, $noask=0) {
+global $mtrt, $pl, $pb_page, $a_dop_descr, $arr_mtr_micro;
 $out=''; $m=$mtrt; $new=''; $fs9='';
+$name00='';
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm ? $nm : $m[$n][1];
@@ -897,6 +897,15 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($ndx > 0) {
       $arr_nm = explode('^', $name);
       $name0 = ' <span class="c2" style="font-size:12px; font-weight:bold;">'.$arr_nm[0].'</span>';
+      $name00 = $arr_nm[0];
+      $name = $arr_nm[1];
+      
+    }
+    $ndx = strpos($name,'#');
+    if ($ndx > 0) {
+      $arr_nm = explode('#', $name);
+      $name0 = $arr_nm[0];
+      $name00 = $arr_nm[0];
       $name = $arr_nm[1];
       
     }
@@ -906,15 +915,28 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
       $nm_dop = $arr_nm[0];
       $nm2 = $arr_nm[1];
       $nm0 = ' <span style="color:#004f92; font-size:12px; font-weight:bold;">'.$nm_dop.'</span>';
+      $nm00 = $nm_dop;
     }
     if ($n==52){$fs9=' style="font-size:11px;"'; }
     if ($n==105||$n==106){$fs9=' style="font-size:9px;white-space: nowrap;"';}
     if ($n==221||$n==231||$n==227){$fs9=' style="white-space: nowrap;"';}
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
-        $out='<tr><td class="tmdl">'.$new.'<div style="float:left;padding-right:5px;min-width:37px;font-weight:normal;font-size:12px">'.$f.'</div> '.$name0.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).$nm0.' <span'.$fs9.'>'.$nm2.'</span></td>';
-        $out.='<td class="dballprice" id="idbld_'.$n.'" title="">?</td>';
-        $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
+        if (isset($arr_mtr_micro)) {
+          $name=str_replace('%','',$name);
+          $arr_mtr_micro[] = array($n, $name00.$nm1.$name.$nm00.$nm2);
+        }
+        if ($dop_descr !=0) {
+          $style_dop = ' style="border-bottom-color: #c8c8c8;"';
+          $st_dop = ' border-bottom-color: #c8c8c8;';
+        }
+        $colspan='8';
+        $out='<tr><td class="tmdl"'.$style_dop.'>'.$new.'<div style="float:left;padding-right:5px;min-width:37px;font-weight:normal;font-size:12px">'.$f.'</div> '.$name0.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).$nm0.' <span'.$fs9.'>'.$nm2.'</span></td>';
+        if ($noask==0) {
+          $out.='<td class="dballprice" id="idbld_'.$n.'" title=""'.$style_dop.'>?</td>';
+          $colspan='9';
+        }
+        $out.='<td'.$style_dop.'>'.$m[$n][3].'</td><td'.$style_dop.'>'.$m[$n][4].'</td><td'.$style_dop.'>'.$m[$n][5].'</td><td'.$style_dop.'>'.$m[$n][6].'</td><td'.$style_dop.'>'.$m[$n][7].'</td><td'.$style_dop.'>'.$m[$n][8].'</td>';
 //        if ($n==52) { $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
         $tara=explode('/',$m[$n][17]);
         $tara[0]=explode(',',$tara[0]); $tara[1]=explode(',',$tara[1]); $tara[2]=explode(',',$tara[2]); $tara[3]=explode(',',$tara[3]);
@@ -923,14 +945,16 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         $name=str_replace('%','',$name); 
         if ($nm_dop !='') $name.= ' '.$nm_dop;
         if ($nm2==' ') $nm2=''; $nm2 = $nm2 ? $nm2 : $m[$n][2]; if ($nm2==' ') $nm2='';
-        if ($tara=='none' || $m[$n][16]=='0') { $out.='<td></td></tr>'; }
+        if ($tara=='none' || $m[$n][16]=='0') { $out.='<td'.$style_dop.'></td></tr>'; }
         else {
           if (1==1 || $pb_page==226 || $pb_page==5001) {
-            $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="f_newRal('.$n.',\''.$nm1.$name.'\',\''.$nm2.'\')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+            $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000;'.$st_dop.'" onclick="f_newRal('.$n.',\''.$nm1.$name.'\',\''.$nm2.'\')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
           } else {
-            $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="ym(988617,\'reachGoal\',\'ClickOrd\');f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+            $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000;'.$st_dop.'" onclick="ym(988617,\'reachGoal\',\'ClickOrd\');f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
           }
         }
+        if ($dop_descr !=0)
+        $out.='<tr><td class="td_descr" colspan="'.$colspan.'" style="font-size:11px; padding-left:3px; text-align:left;; color:#4A4A4A">'.$a_dop_descr[$n].'</td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -943,9 +967,9 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
 }
 return $out;
 }
-// МАТЕРИАЛЫ. Вариант 8. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722
-function fmtr8($n=0, $f='',$nm='',$nm2='',$nm1='') {
-global $mtrt, $pl, $pb_page;
+// МАТЕРИАЛЫ. Вариант 8. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722/ Для мобильных экранов
+function fmtr8($n=0, $f='',$nm='',$nm2='',$nm1='', $dop_descr=0, $noask=0) {
+global $mtrt, $pl, $pb_page, $a_dop_descr;
 $out=''; $out1=''; $out2=''; $m=$mtrt; $new=''; $fs9='';
 /* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
@@ -955,6 +979,12 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     $ndx = strpos($name,'^');
     if ($ndx > 0) {
       $arr_nm = explode('^', $name);
+      $name0 = $arr_nm[0];
+      $name = $arr_nm[1];
+    }
+    $ndx = strpos($name,'#');
+    if ($ndx > 0) {
+      $arr_nm = explode('#', $name);
       $name0 = $arr_nm[0];
       $name = $arr_nm[1];
     }
@@ -971,9 +1001,17 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($n==221||$n==231||$n==227){$fs9=' style="white-space: nowrap;"';}
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
+        $rowspan = '2';
+        if ($dop_descr !=0) {
+          $style_dop = ' style="border-bottom-color: #c8c8c8;"';
+          $st_dop = ' border-bottom-color: #c8c8c8;';
+          $rowspan = '3';
+        }
+
         $out1='<tr><td colspan="8" style="height:7px;border:none;background:linear-gradient(to bottom,#a8a8a8 20%,#c8c8c8 40%,#eeeeee 70%,#ffffff 90%);"></td></tr>';
-        $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.$name0.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).$nm0.' <span'.$fs9.'>'.$nm2.'</span></td>';
-        $out2.='<td rowspan="2" class="dballprice" id="idblm_'.$n.'" title="">?</td>';
+        $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px;">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.$name0.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).$nm0.' <span'.$fs9.'>'.$nm2.'</span></td>';
+        if ($noask==0)
+          $out2.='<td rowspan="'.$rowspan.'" class="dballprice" id="idblm_'.$n.'" title="">?</td>';
 //        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
         $tara=explode('/',$m[$n][17]);
         $tara[0]=explode(',',$tara[0]); $tara[1]=explode(',',$tara[1]); $tara[2]=explode(',',$tara[2]); $tara[3]=explode(',',$tara[3]);
@@ -982,16 +1020,18 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         $name=str_replace('%','',$name); 
         if ($nm_dop !='') $name.= ' '.$nm_dop;
         if ($nm2==' ') $nm2=''; $nm2 = $nm2 ? $nm2 : $m[$n][2]; if ($nm2==' ') $nm2='';
-        if ($tara=='none' || $m[$n][16]=='0') { $out2.='<td rowspan="2"></td></tr>'; }
+        if ($tara=='none' || $m[$n][16]=='0') { $out2.='<td rowspan="'.$rowspan.'"></td></tr>'; }
         else {
           if (1==1 || $pb_page==226 || $pb_page==5001) {
-            $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial; color:#008000" onclick="f_newRal('.$n.',\''.$nm1.$name.'\',\''.($nm2?$nm2:$m[$n][2]).'\')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+            $out2.='<td class="fbuy" rowspan="'.$rowspan.'" style="font:bold 14px arial; color:#008000" onclick="f_newRal('.$n.',\''.$nm1.$name.'\',\''.($nm2?$nm2:$m[$n][2]).'\')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
           } else {
-            $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial; color:#008000" onclick="ym(988617,\'reachGoal\',\'ClickOrd\');f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+            $out2.='<td class="fbuy" rowspan="'.$rowspan.'" style="font:bold 14px arial; color:#008000" onclick="ym(988617,\'reachGoal\',\'ClickOrd\');f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
           }
         }
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
-        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td></tr>';
+        $out2.='<tr><td'.$lnk.$style_dop.'>'.$m[$n][3].'</td><td'.$lnk.$style_dop.'>'.$m[$n][4].'</td><td'.$lnk.$style_dop.'>'.$m[$n][5].'</td><td'.$lnk.$style_dop.'>'.$m[$n][6].'</td><td'.$lnk.$style_dop.'>'.$m[$n][7].'</td><td'.$lnk.$style_dop.'>'.$m[$n][8].'</td></tr>';
+        if ($dop_descr !=0)
+          $out2.='<tr><td class="td_descr" colspan="6" style="font-size:11px; padding-left:3px; text-align:left; color:#4A4A4A; line-height:normal;"'.$lnk.'>'.$a_dop_descr[$n].'</td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span>'.substr($out2,$nm+1);
@@ -1089,7 +1129,7 @@ return $out;
 function ftech18($n=0, $f=0, $np1='', $np2='', $dtext='') {
 global $pb_page, $pkr, $plf, $plc, $plt, $pdwnl; $out='';
 $dright = '';
-if (($n==51) || ($n==52) || ($n==53) || ($n==54) || ($n==63) || ($n==75))
+if (is_array($pdwnl[$n]))
     $dright = ' <div class="dright" style="float: right;width: 70px;text-align: right;padding-right: 5px;font-weight: normal;font-size: 11px;">инструкции</div>';
 $tdt1='<tr style="border-bottom:solid 1px #c8c8c8;"><td class="tmtl"><div class="d18text">'; $tdt2='</div><div class="d18ic"><div class="d18i">'; $tdt3='</div><div class="d18c">'; $tdt4='</div><div class="px0"></div></div>'.$dright.'<div class="px0"></div>'.($dtext ? ('<div class="d18dtext">'.$dtext.'</div>') : '').'</td></tr>';
 if ($n>9 && $pkr[$n]) {
@@ -1098,23 +1138,19 @@ if ($n>9 && $pkr[$n]) {
     if(!$np1) $np1=$pkr[$n][1];
     if(!$np2) $np2=$pkr[$n][2];
     $out=$tdt1.$f.' '.$np1.((!$np2 && $pkr[$n][2]==' ')?'':(' <span style="font-weight:normal; font-size:11px;">'.$np2.'</span>')).$tdt2;
-    if (($n==51) || ($n==52) || ($n==53) || ($n==54)) {
-      $arr53=$pdwnl[$n];
-      $out.= $arr53[0].'" style="width:33px;font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;float:left; padding-left:0; background:rgba(0, 230, 0, 1);">2мм</'.'a>';
-      $out.= $arr53[1].'" style="margin-left:5px;width:33px;font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;float:left; padding-left:0; background:rgba(0, 230, 0, 1);">3мм</'.'a>';
-      $out.= $arr53[2].'" style="margin-left:5px;width:33px;font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;float:left; padding-left:0; background:rgba(0, 230, 0, 1);">4мм</'.'a>';
-      
+    if (is_array($pdwnl[$n])) {
+         $arr53=$pdwnl[$n];
+         if (count($arr53)==3) { $s_width = '33'; $s_ml = '5';}
+         else { $s_width = '52'; $s_ml = '6';}
+         foreach($arr53 as $arr) {
+           $out.= $arr[0].'" style="'.$s_mgl.'width:'.$s_width.'px;font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;float:left; padding-left:0; background:rgba(0, 230, 0, 1);">'.$arr[1].'</'.'a>';
+           $s_mgl = 'margin-left:'.$s_ml.'px;';
+         }
     } else {
-      if (($n==63) || ($n==75)) {
-        $arr53=$pdwnl[$n];
-        $out.= $arr53[0].'" style="width:52px;font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;float:left; padding-left:0; background:rgba(0, 230, 0, 1);">АСТ7</'.'a>';
-        $out.= $arr53[1].'" style="margin-left:6px;width:52px;font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;float:left; padding-left:0; background:rgba(0, 230, 0, 1);">АСТ6</'.'a>';
-      } else {
         if ($pdwnl[$n]) {
           if (strpos($pdwnl[$n],'class="tpdf"')>0) $out.=$pdwnl[$n].'" style="font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;">Инструкция</'.'a>';
           else $out.=$pdwnl[$n].'Скачать инструкцию - '.str_replace('%','',$pkr[$n][1]).'">Инструкция</'.'a>';
         } //else $out.='<div style="height:22px;"></div>';
-      }
     }
     $out.=$tdt3;
     $out.= ($plc[$n] && $n!=27 && $n!=57 && $n!=59 && $n!=61 && ($n<100 || $n==171 || $n==172 || $n==173 || $n==174 || $n==251 || $n==255)) ? ('<!--noindex-->'.$plc[$n].'ЦЕНА - расчет</'.'a><!--/noindex-->') : '';
@@ -1196,34 +1232,16 @@ global $pb_page, $pkr, $plc, $plt, $pdwnl; $out='';
 $tdt1='<tr><td class="tmtl" colspan="3">';
 $tdt2='</td></tr><tr><td class="tmtl1">'; $tdt3='</td><td style="width:110px">'; $tdt4='</td></tr>';
 if ($n>9 && $pkr[$n]) {
-    if ($n==97 || $n==75 || $n==63) {
+  if (is_array($pdwnl[$n])) {
       $arr53=$pdwnl[$n];
-      if ($n==97) {
-          $out.= str_replace('class="tpdf"','id="instr97_1" class="pdf1"',$arr53[0]).'">Инструкция</'.'a>';
-          $out.= str_replace('class="tpdf"','id="instr97_2" class="pdf1"',$arr53[1]).'">Инструкция</'.'a>';
-      } else {
-      if ($n==63) {
-          $out.= str_replace('class="tpdf"','id="instr63_1" class="pdf1"',$arr53[0]).'">Инструкция</'.'a>';
-          $out.= str_replace('class="tpdf"','id="instr63_2" class="pdf1"',$arr53[1]).'">Инструкция</'.'a>';
-      } else {
-          $out.= str_replace('class="tpdf"','id="instr75_1" class="pdf1"',$arr53[0]).'">Инструкция</'.'a>';
-          $out.= str_replace('class="tpdf"','id="instr75_2" class="pdf1"',$arr53[1]).'">Инструкция</'.'a>';
+      foreach($arr53 as $arr) {
+         $out.= str_replace('class="tpdf"','id="'.$arr[2].'" class="pdf1"',$arr[0]).'">Инструкция</'.'a>';
       }
-      }
-      
-    } else {
-    if (($n==51) || ($n==52) || ($n==53) || ($n==54)) {
-      $arr53=$pdwnl[$n];
-      $out.= str_replace('class="tpdf"','id="instr53_2" class="pdf1"',$arr53[0]).'">Инструкция</'.'a>';
-      $out.= str_replace('class="tpdf"','id="instr53_3" class="pdf1"',$arr53[1]).'">Инструкция</'.'a>';
-      $out.= str_replace('class="tpdf"','id="instr53_4" class="pdf1"',$arr53[2]).'">Инструкция</'.'a>';
-      
-    } else {
+  } else {
       if ($pdwnl[$n]) {
         if (strpos($pdwnl[$n],'class="tpdf"')>0) $out.=str_replace('class="tpdf"','class="pdf1"',$pdwnl[$n]).'">Инструкция</'.'a>';
       }
-    }
-    }
+  }
 }
 return $out;
 }

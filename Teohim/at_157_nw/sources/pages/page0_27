@@ -2,13 +2,13 @@
 <table class="table2"><tbody>
 <tr><td class="thead" colspan="7" style="font-size:13px">2. Стоимость Материалов <span style="font-weight:normal">(с НДС)</span><div class="fright mr5 fwn fs11 lh15">Количество материалов округлено до тарного места</div></td></tr>
 <tr style="height:35px;">
-<th<?php if($pb_page==2214) print ' style="width:155px"'; ?>><span>Операция</span></th>
+<th<?php if($pg_pi_set==81) print ' style="width:155px"'; ?>><span>Операция</span></th>
 <th><span>Материал</span></th>
-<th<?php if($pb_page==2214) print ''/*' style="width:50px"'*/; ?>><span>Расход</span><br>кг/м2</th>
-<th<?php if($pb_page==2214) print ''/*' ' style="width:56px"'*/; ?>><span>Цена</span>,<br>руб/кг</th>
+<th<?php if($pg_pi_set==81) print ''/*' style="width:50px"'*/; ?>><span>Расход</span><br>кг/м2</th>
+<th<?php if($pg_pi_set==81) print ''/*' ' style="width:56px"'*/; ?>><span>Цена</span>,<br>руб/кг</th>
 <th style="width:68px"><span>Кол-во</span><br>кг</th>
-<th style="width:<?php print ($pb_page==2214) ? '55px' : '55px';?>;padding:0 1px;"><span>Цена за м2</span>, руб</th>
-<th style="width:<?php print ($pb_page==2214) ? '100px' : '100px';?>;padding:0 1px;"><span>На всю площадь</span><br>стоимость, руб</th>
+<th style="width:<?php print ($pg_pi_set==81) ? '55px' : '55px';?>;padding:0 1px;"><span>Цена за м2</span>, руб</th>
+<th style="width:<?php print ($pg_pi_set==81) ? '100px' : '100px';?>;padding:0 1px;"><span>На всю площадь</span><br>стоимость, руб</th>
 </tr>
 <?php if ($gr) { ?>
 <tr>
@@ -60,7 +60,7 @@
 
 <?php if ($np) { ?>
 
-<?php if ($pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54 || $pb_page==5004 || $pb_page==5005) { ?>
+<?php if ($pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54) { ?>
 </tbody></table>
 <div id="dscr2">
 <table class="table2"><tbody>
@@ -141,7 +141,7 @@
 <td class="o_t" id="o_mnpz" style="width:55px;"></td>
 <td class="o_t100" id="o_snpz" style="width:100px"></td>
 </tr>
-<?php } else if ($pb_page==2227 || $pb_page==2242 || $pg_pi_set==48 || $pg_pi_set==49 || $pg_pi_set==63 || $pg_pi_set==64 || $pg_pi_set==65 || $pg_pi_set==66) { ?>
+<?php } else if ($pg_pi_set==48 || $pg_pi_set==49 || $pg_pi_set==63 || $pg_pi_set==64 || $pg_pi_set==65 || $pg_pi_set==66) { ?>
 <tr>
 <td class="tdleft" style="max-width:155px;" rowspan="3"><div><?php print $snp[0]; ?></div></td>
 <td class="tdmat"><?php print $snp[1] ?></td>
@@ -169,7 +169,7 @@
 </tr>
 <?php }  else{ ?>
 <tr>
-<td class="tdleft" id="id_td_gk" style="max-width:155px;" <?php if (count($snp)==3) { if($pb_page==2223 || $pg_pi_set==37 || $pg_pi_set==39 || $pg_pi_set==43) print 'rowspan="'.(($pg_pi_set==39)?'4':'3').'"'; else print 'rowspan="'.(($pg_pi_set==39)?'3':'2').'"'; } ?>><div><?php print $snp[0]; ?></div></td>
+<td class="tdleft" id="id_td_gk" style="max-width:155px;" <?php if (count($snp)==3) { if($pg_pi_set==71 || $pg_pi_set==37 || $pg_pi_set==39 || $pg_pi_set==43) print 'rowspan="'.(($pg_pi_set==39)?'4':'3').'"'; else print 'rowspan="'.(($pg_pi_set==39)?'3':'2').'"'; } ?>><div><?php print $snp[0]; ?></div></td>
 <td class="tdmat"><?php print $snp[1] ?></td>
 <td class="o_tr50" id="o_rnp">0,40</td>
 <td class="o_tr" id="o_cnp">196,00</td>
@@ -177,7 +177,7 @@
 <td class="o_t" id="o_mnp" style="width:55px;">78,40</td>
 <td style="width:100px" class="o_t100" id="o_snp">78400,00</td>
 </tr>
-<?php if ($pb_page==2223) { ?><tr>
+<?php if ($pg_pi_set==71) { ?><tr>
 <td class="tdmat">Разбавитель К</td>
 <td class="o_tr50" id="o_rgk">0,04</td>
 <td class="o_tr" id="o_cgk">100,00</td>
@@ -214,9 +214,9 @@ if ($pg_pi_set==39) { ?><tr id="id_tr_2231">
 </tr>
 <?php } ?>
 <?php } ?>
-<?php if ($sh && $pb_page!=2235 && $pb_page!=2238) { ?></tbody></table><?php } ?>
+<?php if ($sh && $pg_pi_set!=85 && $pg_pi_set!=95) { ?></tbody></table><?php } ?>
 
-<?php } /* if ($pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54 || $pb_page==5004 || $pb_page==5005) */ ?>
+<?php } /* if ($pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54) */ ?>
 
 <?php }
 if ($ml) { ?>
@@ -231,11 +231,11 @@ if ($ml) { ?>
 </tr>
 <?php } $tmpS = true; ?>
 
-<?php if ($ne || $fs || $fl>0 || $pg_pi_set == 83 || $pb_page==2238) { ?>
-<?php if ($sh && $pb_page!=2235 && $pb_page!=2238) { ?><table class="table2"><tbody><?php } ?>
+<?php if ($ne || $fs || $fl>0 || $pg_pi_set == 83 || $pg_pi_set==95) { ?>
+<?php if ($sh && $pg_pi_set!=85 && $pg_pi_set!=95) { ?><table class="table2"><tbody><?php } ?>
 <?php if ($fs) { ?>
 <tr>
-<td class="tdleft" style="max-width:155px;"<?php if (count($sfs)==3 && ($pg_pi_set==48 || $pg_pi_set==49 || $pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54 || $pg_pi_set==65 || $pg_pi_set==66 || $pb_page==2227 || $pb_page==2242 || $pb_page==5004 || $pb_page==5005)) print ' rowspan="2"'; ?>><div><?php print $sfs[0] ?></div></td>
+<td class="tdleft" style="max-width:155px;"<?php if (count($sfs)==3 && ($pg_pi_set==48 || $pg_pi_set==49 || $pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54 || $pg_pi_set==65 || $pg_pi_set==66)) print ' rowspan="2"'; ?>><div><?php print $sfs[0] ?></div></td>
 <td class="tdmat" id="o_pfs"><?php print $sfs[1] ?></td>
 <td class="o_tr50" id="o_rfs">0,35</td>
 <td class="o_tr" id="o_cfs">202,00</td>
@@ -243,7 +243,7 @@ if ($ml) { ?>
 <td  class="o_t" id="o_mfs" style="width:55px;">70,70</td>
 <td class="o_t100" id="o_sfs" style="width:100px;">70700,00</td>
 </tr>
-<?php if (count($sfs)==3 && ($pg_pi_set==48 || $pg_pi_set==49 || $pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54 || $pg_pi_set==65 || $pg_pi_set==66 || $pb_page==2227 || $pb_page==2242 || $pb_page==5004 || $pb_page==5005)) { ?>
+<?php if (count($sfs)==3 && ($pg_pi_set==48 || $pg_pi_set==49 || $pg_pi_set==51 || $pg_pi_set==52 || $pg_pi_set==53 || $pg_pi_set==54 || $pg_pi_set==65 || $pg_pi_set==66)) { ?>
 <tr>
 <td class="tdmat"><?php print $sfs[2] ?></td>
 <td class="o_tr50" id="o_rsk">0,00</td>
@@ -271,7 +271,7 @@ if ($ml) { ?>
 <td  class="o_t" id="o_mfl2" style="width:55px;">0,70</td>
 <td class="o_t100" id="o_sfl2" style="width:100px;">0,00</td>
 </tr>
-<?php } if (!$fl || $fl>0 || $pg_pi_set == 83 || $pb_page==2238) { ?>
+<?php } if (!$fl || $fl>0 || $pg_pi_set == 83 || $pg_pi_set==95) { ?>
 <tr>
 <th colspan="2" class="o_tb13" style="width:420px">Итого:</th>
 <th colspan="2" id="o_icena">&nbsp;</th>

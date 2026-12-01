@@ -273,3 +273,5 @@ print fmtr8(185,'','%«Люкс» лак для дерева%','(глянцев�
  <img src="/img/poliuretanovyj-lak-dlja-betona.jpg" title="" alt=""/>
  <img src="/img/poliuretanovyj-lak-dlja-pola.jpg" title="" alt=""/>
 </div>
+<?php fmtr_micro_cat('Полиуретановые лаки Элакор-ПУ', 'Полиуретановые лаки надежно и экономично защищают от механического и химического воздействия поверхности из минеральных материалов (бетон, кирпич, бетонная плитка, камень), а также поверхности из металла и дерева.', '/img/poliuretanovyj-lak.jpg', $arr_mtr_micro);
+?>

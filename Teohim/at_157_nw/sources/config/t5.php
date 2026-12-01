@@ -111,27 +111,27 @@
 *end*18
 
 *number*19
-*options*		0000000000
+*options*		1000000000
 *file*			text5_19
-*name*			empty19
+*name*			Меры безопасности 1
 *end*19
 
 *number*20
-*options*		0000000000
+*options*		1000000000
 *file*			text5_20
-*name*			empty20
+*name*			Меры безопасности 2
 *end*20
 
 *number*21
-*options*		0000000000
+*options*		1000000000
 *file*			text5_21
-*name*			empty21
+*name*			Меры безопасности 3
 *end*21
 
 *number*22
-*options*		0000000000
+*options*		1000000000
 *file*			text5_22
-*name*			empty22
+*name*			Меры безопасности 4
 *end*22
 
 *number*23

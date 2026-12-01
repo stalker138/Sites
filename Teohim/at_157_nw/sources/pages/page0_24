@@ -6,6 +6,7 @@ $txt=@file_get_contents($pb_root.'sys/materials_dop'); $mtr_dop=false; $mtr_dop[
     else $mtr_dop[]=false;
 }
 
+
 //массив группировочных ссылок (ссылки в верхней правой части таблицы)
 $a_gr_link = false;
 $a_gr_link[1104]=array('<l1 id="104">', '%Все грунтовки по бетону%');  // </l1> 
@@ -123,6 +124,7 @@ $a_descr[17]="downloads/elakor-pu-emal-60.pdf";
 $a_descr[18]="downloads/poliuretan-emal-fakturnaja.pdf";
 $a_descr[19]="downloads/kraska-asfalta.pdf";
 $a_descr[20]="downloads/elakor-pu-emal-60-polumat.pdf";
+$a_descr[21]="downloads/poliuretan-emal-gladkaya.pdf";
 $a_descr[22]="downloads/elakor-pu-emal-60-gl.pdf";
 $a_descr[23]="downloads/poliuretanovyi-lak.pdf";
 $a_descr[24]="downloads/elakor-pu-emal-60-sk-prof.pdf";
@@ -177,6 +179,7 @@ $a_descr[95]="downloads/pu-1k-lak-polumatovyj.pdf";
 $a_descr[97]="downloads/pu-2k-lak-matovyj.pdf";
 $a_descr[105]="downloads/sealer.pdf";  // 
 $a_descr[106]="downloads/sealer-b.pdf";  // 
+$a_descr[120]="downloads/elakor-pz-t4.pdf";
 $a_descr[122]="downloads/elakor-pz-t1b.pdf";  // 1.5.4. Безыскровый Полиуретан-цементный пол Т1/Б, 3-7мм
 $a_descr[123]="downloads/elakor-pz-t1-ast7.pdf";  // 1.5.1. Полиуретан-цементный пол Т1
 $a_descr[124]="downloads/elakor-pz-t4.pdf";  // 1.5.1. Полиуретан-цементный пол Т1
@@ -209,6 +212,7 @@ $a_descr[163]="downloads/grunt-zinc.pdf";  // Элакор-ЭД %Грунт-Ци
 $a_descr[164]="downloads/elakor-ed-grunt-ak3-emal.pdf";  // 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
 $a_descr[165]="downloads/elakor-pu-emal-metal.pdf";  // 
 $a_descr[166]="downloads/elakor-pu-luks-emal-t.pdf";  // Люкс Эмаль-Т - светостойкая краска для металла
+$a_descr[167]="downloads/elakor-pu-grunt-ak3-emal.pdf";  // 
 $a_descr[168]="downloads/elakor-pu-grunt-zinc.pdf";  // 
 $a_descr[181]="downloads/elakor-pu-parketnyj-lak.pdf";  // 6.1 Паркетный лак
 $a_descr[195]="downloads/lyuks-ema-dlya-dereva.pdf";  //  Люкс Эмаль для дерева (полиуретановая, УФ-стойкая)
@@ -217,10 +221,32 @@ $a_descr[205]="downloads/eko-emal-60.pdf";  //
 $a_descr[206]="downloads/elakor-pu-eko-emal-metal.pdf";  // 7.3. «Эко» Эмаль для Металла
 $a_descr[209]="downloads/eko-lak-60.pdf";  // 
 $a_descr[223]="downloads/elakor-mb2-kraska.pdf";  // 
+$a_descr[227]="downloads/elakor-mb1-fljuat.pdf";  // 
 $a_descr[257]="downloads/betonokontakt.pdf";  // 
 $a_descr[261]="downloads/elakor-pu-kley-2k.pdf";  // 1.7.5. Клей для резиновых матов
 $a_descr[262]="downloads/kley-gazon.pdf";  // 
 
+$a_dop_descr[11]='Наиболее применяемый. Эффективно пропитывает поверхность. 1К. Расход 0,2-0,5кг/м2.  Проникает 2-3мм. Нанесение от -30°С. С растворителем.';
+$a_dop_descr[13]='Без запаха при нанесении.  2К. Расход 0,15-0,3кг/м2. Проникает 1-2мм. Нанесение от +5°С. Без растворителя.';
+$a_dop_descr[14]='Для вертикальных поверхностей. 1К. Расход 0,15-0,3кг/м2.  Проникает 1-2мм. Нанесение от -30°С. С растворителем.';
+$a_dop_descr[15]='Для антистатических токопроводящих покрытий. 2К. Расход 0,15-0,2кг/м2.  Нанесение от +5°С. С растворителем.';
+
+$a_dop_descr[79]='Эффективно запечатывает поры поверхности. 1К. Расход 0,2-0,5кг/м2. Проникает 1-2мм. Нанесение от минус 30°С. С растворителем.';
+
+$a_dop_descr[81]='Для восстановления, ремонта полимерных покрытий.  1К. Расход 0,1-0,2кг/м2. Нанесение от минус 30°С. С растворителем.';
+$a_dop_descr[83]='Для малопористых или упрочнение «слабых» поверхностей. 2К. Расход 0,2-0,5кг/м2. Проникает 4-5мм. Нанесение от +5°С. С растворителем.';
+$a_dop_descr[85]='Для бетонов >М500, других малопористых поверхностей, камня. 2К. Расход 0,2-0,5кг/м2. Проникает 4-10мм. Нанесение от +5°С. С растворителем.';
+
+$a_dop_descr[130]='Для антистатических токопроводящих покрытий. Без запаха.  2К. Расход 0,15-0,2кг/м2.  Нанесение от +5°С. Без растворителя.';
+$a_dop_descr[131]='Светостойкий, УФ-стойкий грунт – пропитка. 2К. Расход 0,2-0,5кг/м2. Проникает 2-3мм. Нанесение от +5°С. С растворителем.';
+
+$a_dop_descr[149]='Светостойкий, УФ-стойкий, паропроницаемый. 2К. Расход 0,15-0,4кг/м2. Проникает 1-2мм. Нанесение от +5°С. Без растворителя.';
+
+$a_dop_descr[161]='Адгезионный грунт для антикоррозионных покрытий. 1К. Расход 0,1-0,15кг/м2. Нанесение от минус 30°С. С растворителем.';
+$a_dop_descr[167]='Антикоррозионный грунт для металла (с фосфатом цинка). 2К. Расход 0,15-0,4кг/м2. Нанесение от +5°С. С растворителем.';
+$a_dop_descr[168]='Цинкнаполненный грунт для антикоррозионных покрытий. 1К. Расход 0,2-0,6кг/м2. Нанесение от минус 30°С. С растворителем.';
+
+$a_dop_descr[201]='Для прямого контакта с питьевой водой, пищевыми продуктами. 1К. Расход 0,15-0,3кг/м2.  Проникает 2-3мм. Нанесение от -30°С. С растворителем.';
 
 //ТЕХНОЛОГИЯ
 $a_tech=false;
@@ -317,6 +343,73 @@ function add_micro_prop($name="", $val = '', $delim='') {
   return $s_out;
 }
 
+function fmtr_micro_cat($name='', $descr='', $img='', $arr_mtr=false) {
+global $mtr,$mtr_dop,$pb_root,$pb_domain,$pb_full_url,$pl;
+   $s_out = '<script type="application/ld+json"> {
+      "@context": "https://schema.org/",
+      "@type": "OfferCatalog",
+      "url": "'.$pb_domain.$pb_full_url.'",
+      "name": "'.$name.'",
+      "image": "'.$pb_domain.$img.'",
+      "description": "'.$descr.'",
+      "itemListElement": [';
+   $s_out2 = '<script type="application/ld+json"> {
+      "@context": "https://schema.org/",
+      "@type": "CollectionPage",
+      "url": "'.$pb_domain.$pb_full_url.'",
+      "name": "'.$name.'",
+      "image": "'.$pb_domain.$img.'",
+      "description": "'.$descr.'",
+      "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [';
+      $delim = '';
+      $position = 1;
+      foreach($arr_mtr as $arr) {
+          $n_mat = $arr[0];
+          $is_micro = $mtr_dop[$n_mat][25];
+          if ($is_micro!=1) continue;
+          $price=preg_replace('/[^0-9]+/', '', $mtr[$n_mat][8]);
+          $pricemax=preg_replace('/[^0-9]+/', '', $mtr[$n_mat][3]);
+          $href='';
+          if ($pl[$n_mat])
+             $href=$pb_domain.substr($pl[$n_mat], 9, strlen($pl[$n_mat])-11);
+          $pos = strpos($href, '.pdf');
+          if ($pos!=0) $href = '';
+          $s_out.=$delim.' {
+            "@type": "Offer",
+            "name": "'.$arr[1].'",
+            "description": "'.$mtr_dop[$n_mat][26].'",
+            "url": "'.$href.'",
+            "price": '.$price.',
+            "priceCurrency": "RUB",
+            "image": "'.$pb_domain.'/img/mtr/p'.$n_mat.'.png",
+            "availability": "https://schema.org/InStock"
+          }';
+          $s_out2.=$delim.' {
+            "@type": "ListItem",
+            "position": "'.$position.'",
+            "name": "'.$arr[1].'",
+            "description": "'.$mtr_dop[$n_mat][26].'",
+            "url": "'.$href.'",
+            "image": "'.$pb_domain.'/img/mtr/p'.$n_mat.'.png"
+          }';
+          $delim = ',';
+          $position++;
+      }
+     $s_out.='
+     ]
+    }
+   </script>';
+     $s_out2.='
+     ]
+     }
+    }
+   </script>';
+   print $s_out;
+   print $s_out2;
+}
+
 function fmtr_og($n_mat=0, $pubdt='') {
 //вывод микроразметки og страницы по массиву индексов материалов 
  global $mtr,$mtr_dop,$pb_root,$pb_domain,$pb_full_url;
@@ -367,7 +460,7 @@ function fmtr_og($n_mat=0, $pubdt='') {
  <meta property="og:title" content="'.$mtr_dop[$n_mat][14].'">
  <meta property="og:description" content="'.$mtr_dop[$n_mat][26].'">
  <meta property="og:url" content="'.$pb_domain.$pb_full_url.'">
- <meta property="og:image" content="https://teohim.ru//img/mtr/p'.$n_mat.'.png">
+ <meta property="og:image" content="https://teohim.ru/img/mtr/p'.$n_mat.'.png">
  <meta property="og:product:availability" content="in stock">
  <meta property="og:product:price:amount" content="'.$price.'">
  <meta property="og:product:price:currency" content="RUB">
@@ -390,7 +483,7 @@ function fmtr_og($n_mat=0, $pubdt='') {
       $d3 = date("Y-m-d", filemtime($pb_root.'/sys/materials_dop'));
       $moddt = max($d1, $d2, $d3);
       $s_out .= '
-         "dateModified ": "'.$moddt.'",';
+         "dateModified": "'.$moddt.'",';
       }
       $s_out .= '
          "publisher": {
@@ -406,7 +499,7 @@ function fmtr_og($n_mat=0, $pubdt='') {
  $s_out .= '
     "name": "'.$mtr_dop[$n_mat][14].'",
     "description": "'.$mtr_dop[$n_mat][26].'",
-    "image": "https://teohim.ru//img/mtr/p'.$n_mat.'.png",';
+    "image": "https://teohim.ru/img/mtr/p'.$n_mat.'.png",';
  $s_out .= '
     "brand": {
         "@type": "Brand",
@@ -777,7 +870,8 @@ function pack_set_new($arr_pack=false, $kol_comp=0, $n_mat=0, $on_z = 0) {
    $tar.=($tar=='') ? '' : ' ';
    $fas = $row[1];
    $nac = $row[2];
-   if ($nac!='' && $nac!='0') {
+   print('<!-- nac1 "'.$nac.'" -->');
+   if ($nac!='' && $nac!='0' && $nac!=0) {
      $s_nac = ' (';
      if ($nac[0]=='-')
         $s_nac .= 'минус ';
@@ -785,7 +879,8 @@ function pack_set_new($arr_pack=false, $kol_comp=0, $n_mat=0, $on_z = 0) {
         $s_nac .= '+';
      $s_nac .= str_replace('-', '', $nac).'р/'.$s_weight; 
      $s_nac .= ')';
-     if (count($arr_pack)>1 && $on_z==1) {
+   print('<!-- s_nac '.$s_nac.' -->');
+     if (count($arr_pack)>1 && $on_z==1 && $kol_comp>1) {
        $nac_str = $s_nac;
        $s_nac = '';
      }

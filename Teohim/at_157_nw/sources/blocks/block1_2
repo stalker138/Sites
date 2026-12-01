@@ -191,3 +191,5 @@ print $thp8.fmtr8(58).fmtr8(57).fmtr8(60).fmtr8(61).fmtr8(62).fmtr8(63).fmtr8(65
   <img src="/img/57_polimernye_nalivnye_poly_v_bolnice.jpg" title="" alt="" />
   <img src="/img/57_poliuretanovye_nalivnye_poly_v_avto-servise.jpg" title="" alt="" />
 </div>
+<?php fmtr_micro_cat('Материалы для устройства полимерных наливных полов Элакор', 'Наливные полимерные полы обеспечивают стойкость к механическим и химическим нагрузкам, придают высокие декоративные свойства. Широко применяются в промышленном и жилищно-гражданском строительстве для решения широкого спектра задач.', '/img/57_jepoksidnye_nalivnye_poly_v_klube.jpg', $arr_mtr_micro);
+?>
